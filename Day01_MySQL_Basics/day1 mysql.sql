@@ -1,0 +1,16 @@
+SHOW DATABASES;
+
+CREATE DATABASE MCA_PRACTICAL;
+
+USE MCA_PRACTICAL;
+
+CREATE TABLE Student (
+    Student_ID INT PRIMARY KEY,
+    Student_Name VARCHAR(50),
+    Age INT,
+    Course VARCHAR(30)
+);
+
+DESC Student;
+
+SHOW TABLES;

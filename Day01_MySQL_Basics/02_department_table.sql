@@ -11,10 +11,7 @@ Date         : 02-12-2026
 --------------------------------------------------
 */
 
-
 USE college_db;
-
-
 CREATE TABLE department
 (
     department_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -22,8 +19,7 @@ CREATE TABLE department
     building VARCHAR(50) DEFAULT 'Main Block'
 );
 
-
 DESCRIBE department;
-
-
 SHOW TABLES;
+
+

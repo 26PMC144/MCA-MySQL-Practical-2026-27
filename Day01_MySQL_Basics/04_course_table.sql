@@ -11,10 +11,7 @@ Date         : 02-12-2026
 --------------------------------------------------
 */
 
-
 USE college_db;
-
-
 CREATE TABLE course
 (
     course_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -25,8 +22,6 @@ CREATE TABLE course
     status VARCHAR(20) DEFAULT 'Active'
 );
 
-
 DESCRIBE course;
-
-
 SHOW TABLES;
+

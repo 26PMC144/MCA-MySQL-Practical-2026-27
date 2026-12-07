@@ -10,12 +10,6 @@ Date         : 02-12-2026
 */
 
 CREATE DATABASE IF NOT EXISTS college_db;
-
-
 USE college_db;
-
-
 SELECT DATABASE();
-
-
 SHOW DATABASES;

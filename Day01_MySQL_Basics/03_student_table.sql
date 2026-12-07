@@ -10,11 +10,7 @@ Author       : 26PMC144
 Date         : 02-12-2026
 --------------------------------------------------
 */
-
-
 USE college_db;
-
-
 CREATE TABLE student
 (
     student_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -28,9 +24,6 @@ CREATE TABLE student
     FOREIGN KEY (department_id)
     REFERENCES department(department_id)
 );
-
-
 DESCRIBE student;
-
-
 SHOW TABLES;
+

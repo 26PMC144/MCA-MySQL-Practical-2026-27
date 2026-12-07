@@ -9,9 +9,7 @@ Author       : Rithu Merin Raju
 Date         : 02-12-2026
 --------------------------------------------------
 */
-
 USE college_db;
-
 -- 1. Insert valid department records
 INSERT INTO department
 (department_name, building)

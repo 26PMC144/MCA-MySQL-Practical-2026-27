@@ -87,6 +87,7 @@ Removes rows individually and can be slower for large tables.
 Can use a WHERE clause to delete selected rows.
 Does not normally reset AUTO_INCREMENT.
 Can be rolled back when used inside a transaction with transactional tables.
+
 <img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/34e2119c-b026-4701-b1d8-83cc45f138c7" />
 
 18. Why will DROP TABLE department fail?
@@ -99,6 +100,7 @@ Steps to safely drop the table:
 2. Drop the FOREIGN KEY constraint from the student table.
 3. Drop the student table or otherwise handle its dependent records, depending on the requirement.
 4. Finally, drop the department table.
+
 <img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/af5e0db0-a907-404b-a4dd-8f3f66fa8a06" />
 
 
